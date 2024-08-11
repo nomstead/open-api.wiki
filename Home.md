@@ -1,1 +1,1 @@
-Use this open API to create resources and tools for the game https://kingdom.so.
+Use this open API to create resources and tools around the game https://kingdom.so.
