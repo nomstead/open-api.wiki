@@ -28,7 +28,8 @@ The response contains two main arrays: `toBuy` and `toSell`.
         "category": "object category",
         "subCategory": "object sub category",
         "metadata": "object metadata",
-        "imageUrl": "full image url"
+        "imageUrl": "full image url",
+        "thumbnailImageUrl": "Thumbnail image url",
       },
       "pricing": {
         "unitPrice": 100,
@@ -47,7 +48,8 @@ The response contains two main arrays: `toBuy` and `toSell`.
         "category": "object category",
         "subCategory": "object sub category",
         "metadata": "object metadata",
-        "imageUrl": "full image url"
+        "imageUrl": "full image url",
+        "thumbnailImageUrl": "Thumbnail image url",
       },
       "pricing": {
         "unitPrice": 50,
@@ -70,6 +72,7 @@ The response contains two main arrays: `toBuy` and `toSell`.
   - `subCategory`: The subcategory of the object.
   - `metadata`: Additional metadata related to the object.
   - `imageUrl`: The URL of the object's image.
+  - `thumbnailImageUrl`: The URL of the object's thumbnail image.
 
 - **pricing**
   - `unitPrice`: The price per unit of the object.
