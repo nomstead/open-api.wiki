@@ -6,7 +6,7 @@ The Marketplace API provides developers with access to items available for purch
 ## Endpoint
 
 ### Get Marketplace Items
-- **URL**: `https://api.kingdom.so/open/marketplace`
+- **URL**: `https://api.nomstead.com/open/marketplace`
 - **Method**: `GET`
 - **Response Format**: `application/json`
 
@@ -20,7 +20,7 @@ The response contains two main arrays: `toBuy` and `toSell`.
   "toBuy": [
     {
       "tile": {
-        "url": "https://kingdom.so/owner-slug/tile-id",
+        "url": "https://nomstead.com/owner-slug/tile-id",
         "owner": "owner slug"
       },
       "object": {
@@ -40,7 +40,7 @@ The response contains two main arrays: `toBuy` and `toSell`.
   "toSell": [
     {
       "tile": {
-        "url": "https://kingdom.so/owner-slug/tile-id",
+        "url": "https://nomstead.com/owner-slug/tile-id",
         "owner": "owner slug"
       },
       "object": {
@@ -84,7 +84,7 @@ To retrieve the marketplace items, send a `GET` request to the endpoint. The res
 
 ## Example Request
 ```bash
-curl -X GET https://api.kingdom.so/open/marketplace
+curl -X GET https://api.nomstead.com/open/marketplace
 ```
 
 ## Error Handling
